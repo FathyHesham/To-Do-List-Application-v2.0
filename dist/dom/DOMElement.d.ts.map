@@ -1,0 +1,1 @@
+{"version":3,"file":"DOMElement.d.ts","sourceRoot":"","sources":["../../src/dom/DOMElement.ts"],"names":[],"mappings":"AAKA,qBAAa,UAAU;IAEtB,QAAQ,EAAE,eAAe,CAAC;IAC1B,aAAa,EAAE,gBAAgB,CAAC;IAChC,gBAAgB,EAAE,gBAAgB,CAAC;IACnC,iBAAiB,EAAE,iBAAiB,CAAC;IAGrC,mBAAmB,EAAE,cAAc,CAAC;IACpC,sBAAsB,EAAE,cAAc,CAAC;IAGvC,OAAO,CAAC,UAAU;;CAiBlB"}
